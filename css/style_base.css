@@ -9,14 +9,14 @@
     --primary-color: #000;
     --secondary-color:#f2f2f2;
     --decoration-color:#c79800;
-   }
+}
 
 body{
     background:var(--secondary-color);
     font-family: 'Roboto';
     color:var(--primary-color);
     width: 100%;
-  }
+}
 
 header{
     background-color:var(--primary-color);
@@ -76,7 +76,6 @@ nav ul li a:hover::before{
 }
 .social ul {
 	list-style: none;
-   
 }
 
 .social ul li a {
